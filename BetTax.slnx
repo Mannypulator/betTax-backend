@@ -1,0 +1,30 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="Directory.Build.props" />
+    <File Path="Directory.Build.targets" />
+    <File Path="Directory.Packages.props" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/BetTax.Web/BetTax.Web.csproj" />
+    <Project Path="src/BetTax.Worker/BetTax.Worker.csproj" />
+  </Folder>
+  <Folder Name="/src/Modules/" />
+  <Folder Name="/src/Modules/Payments/">
+    <Project Path="src/Modules/Payments/BetTax.Modules.Payments.Core/BetTax.Modules.Payments.Core.csproj" />
+    <Project Path="src/Modules/Payments/BetTax.Modules.Payments.Infrastructure/BetTax.Modules.Payments.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/src/Modules/Reporting/">
+    <Project Path="src/Modules/Reporting/BetTax.Modules.Reporting.Contracts/BetTax.Modules.Reporting.Contracts.csproj" />
+    <Project Path="src/Modules/Reporting/BetTax.Modules.Reporting.Core/BetTax.Modules.Reporting.Core.csproj" />
+    <Project Path="src/Modules/Reporting/BetTax.Modules.Reporting.Infrastructure/BetTax.Modules.Reporting.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/src/Modules/Taxation/">
+    <Project Path="src/Modules/Taxation/BetTax.Modules.Taxation.Contracts/BetTax.Modules.Taxation.Contracts.csproj" />
+    <Project Path="src/Modules/Taxation/BetTax.Modules.Taxation.Core/BetTax.Modules.Taxation.Core.csproj" />
+    <Project Path="src/Modules/Taxation/BetTax.Modules.Taxation.Infrastructure/BetTax.Modules.Taxation.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/src/Shared/">
+    <Project Path="src/Shared/BetTax.Shared.Core/BetTax.Shared.Core.csproj" />
+    <Project Path="src/Shared/BetTax.Shared.Infrastructure/BetTax.Shared.Infrastructure.csproj" />
+  </Folder>
+</Solution>

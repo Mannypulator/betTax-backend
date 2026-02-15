@@ -1,0 +1,22 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="../../../Shared/BetTax.Shared.Core/BetTax.Shared.Core.csproj" />
+    <ProjectReference Include="../../Taxation/BetTax.Modules.Taxation.Contracts/BetTax.Modules.Taxation.Contracts.csproj" />
+    <ProjectReference Include="../BetTax.Modules.Reporting.Contracts/BetTax.Modules.Reporting.Contracts.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Entities/" />
+    <Folder Include="Features/" />
+    <Folder Include="Features/UpdateSummary/" />
+    <Folder Include="Interfaces/" />
+  </ItemGroup>
+
+</Project>
